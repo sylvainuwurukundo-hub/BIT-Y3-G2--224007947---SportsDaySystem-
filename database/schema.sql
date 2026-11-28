@@ -1,0 +1,39 @@
+CREATE DATABASE sports_day_system CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
+USE sports_day_system;
+
+CREATE TABLE users (
+ user_id INT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+ username VARCHAR(100) NOT NULL UNIQUE,
+ email VARCHAR(150) NOT NULL UNIQUE,
+ password_hash VARCHAR(255) NOT NULL,
+ role ENUM('admin','school','student') NOT NULL,
+ created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+) ENGINE=InnoDB;
+
+CREATE TABLE schools (
+ school_id INT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+ name VARCHAR(150) NOT NULL,
+ location VARCHAR(150) NOT NULL,
+ contact_email VARCHAR(150) NOT NULL
+) ENGINE=InnoDB;
+
+CREATE TABLE events (
+ event_id INT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+ school_id INT UNSIGNED NOT NULL,
+ title VARCHAR(150) NOT NULL,
+ event_date DATE NOT NULL,
+ venue VARCHAR(150) NOT NULL,
+ CONSTRAINT fk_events_school FOREIGN KEY (school_id) REFERENCES schools(school_id)
+ ON UPDATE CASCADE ON DELETE RESTRICT
+) ENGINE=InnoDB;
+
+CREATE TABLE registrations (
+ reg_id INT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+ event_id INT UNSIGNED NOT NULL,
+ student_name VARCHAR(150) NOT NULL,
+ class_name VARCHAR(100) NOT NULL,
+ race_category VARCHAR(100) NOT NULL,
+ status VARCHAR(30) NOT NULL DEFAULT 'pending',
+ CONSTRAINT fk_registrations_event FOREIGN KEY (event_id) REFERENCES events(event_id)
+ ON UPDATE CASCADE ON DELETE RESTRICT
+) ENGINE=InnoDB;
