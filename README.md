@@ -2,7 +2,7 @@
 
 A responsive PHP/MySQL application built with the course technologies: HTML5, CSS3, vanilla JavaScript, PHP MVC-style organization, PDO, MySQL, sessions, prepared statements and a Fetch/JSON search endpoint. it allows schools to organize events and students to register for races.
 
-## Agreed account workflow
+## Account workflow
 
 - Students create their own accounts from **Student sign up**. Public registration always assigns the `student` role; the form never accepts a role value.
 - Students and administrators use the same login page. After password verification, PHP reads the stored role and opens the appropriate dashboard.
@@ -52,7 +52,7 @@ The supplied `registrations` table has no `user_id` column. To preserve the sche
 
 ## Test plan
 
-See `docs/TEST_PLAN.md`. Test using your database and sample records; do not reset it.
+See `docs/TEST_PLAN.md`. Test using your database and sample records; do not reset it; there's a one-time admin account registration.
 
 ## Demo outline (2–3 minutes)
 
