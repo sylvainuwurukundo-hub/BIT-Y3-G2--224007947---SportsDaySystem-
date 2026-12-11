@@ -1,6 +1,6 @@
 # Online School Sports Day System
 
-A responsive PHP/MySQL application built with the Day 1–Day 10 course technologies: HTML5, CSS3, vanilla JavaScript, PHP MVC-style organization, PDO, MySQL, sessions, prepared statements and a Fetch/JSON search endpoint.
+A responsive PHP/MySQL application built with the course technologies: HTML5, CSS3, vanilla JavaScript, PHP MVC-style organization, PDO, MySQL, sessions, prepared statements and a Fetch/JSON search endpoint. it allows schools to organize events and students to register for races.
 
 ## Agreed account workflow
 
