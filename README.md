@@ -56,10 +56,6 @@ See `docs/TEST_PLAN.md`. Test using your database and sample records; do not res
 
 ## Demo outline (2–3 minutes)
 
-Show the login page, student self-registration, student login and race application, then administrator login and school/event/registration management. Demonstrate event search and explain the four-table relationships and the limitation that registrations do not have a `user_id` foreign key in the provided schema.
-
-## Project Demonstration Video
-
 The demonstration video for the Online School Sports Day System can be viewed using the link below:
 
 [Watch the Project Demonstration Video]
